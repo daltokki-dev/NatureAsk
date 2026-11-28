@@ -8,6 +8,9 @@ in 0.2 s with no AI call at all.
 
 Built for Google **#BuildHybridAI 2026** (Android).
 
+**Test APK:** [download NatureAsk-hackathon-b50-arm64.apk](https://github.com/daltokki-dev/NatureAsk/releases/latest)
+(Android 10 or later, arm64; works on any test phone, Gemini Nano is used where available).
+
 ![Easy on the phone, hard in the cloud](docs/images/gallery1_hybrid.jpg)
 
 | Measured on real photos (Galaxy Z Fold7, Gemini Nano 4) | |
