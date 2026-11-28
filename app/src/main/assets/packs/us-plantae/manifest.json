@@ -1,0 +1,70 @@
+{
+ "format": 1,
+ "pack_id": "us-plantae",
+ "version": "2026.11.28.1",
+ "region": "US",
+ "taxon_group": "plantae",
+ "model": {
+  "id": "bioclip-2.5-mobile-fastvit@f16w:0ac63d35d6ce",
+  "embedding_dim": 1024,
+  "input": {
+   "size": 224,
+   "resize_short": 255,
+   "layout": "NCHW",
+   "range": "0..1"
+  }
+ },
+ "species_count": 14207,
+ "files": {
+  "text_table": "text_table.f16.bin",
+  "species": "species.jsonl",
+  "details": "details.jsonl",
+  "coarse_table": "coarse_table.f16.bin"
+ },
+ "prior": null,
+ "coarse": {
+  "classes": [
+   "plant",
+   "insect",
+   "bird",
+   "fungus",
+   "mammal",
+   "other_life",
+   "not_life"
+  ],
+  "target": "plant"
+ },
+ "scoring": {
+  "top_k": 25,
+  "temperature": 0.03,
+  "coarse_temperature": 0.03,
+  "beta": 0.5,
+  "prior_floor": -12.0,
+  "crops": 3,
+  "knn": null
+ },
+ "thresholds": {
+  "species": 0.85,
+  "genus": 0.6,
+  "family": 0.5
+ },
+ "ood": {
+  "min_top_sim": 0.0,
+  "coarse_min_prob": 0.7
+ },
+ "refs": null,
+ "tuned": false,
+ "sources": {
+  "taxonomy": "GBIF Backbone Taxonomy",
+  "occurrences": "GBIF.org occurrence search, country=US, built 2026-11-16",
+  "names": "GBIF vernacular names",
+  "text_encoder": "imageomics/bioclip-2.5-vith14 (MIT)",
+  "reference_photos": null
+ },
+ "sha256": {
+  "text_table.f16.bin": "67503e895cff44a223b021db934a3971f45c696c2123d6025df1f5cd09cf79de",
+  "species.jsonl": "293a9e812ca4080cd95a4a53583e9adb7a47082e6e240290ab787104c5df5ebc",
+  "details.jsonl": "66973af5ba6459080b6b031e3c16bc2e11cc718471c42b47b833ba805730b23b",
+  "coarse_table.f16.bin": "7845c0d079b12b3d67e2c96971bc72b9197c549aafe5fe3e2c5b9af67750e53b"
+ }
+}

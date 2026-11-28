@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher: white leaf with a Gemini sparkle (inside the 72dp safe zone) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="27" android:translateY="31">
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+            android:pathData="M40,6C22,6 8,16 8,30c0,4 1.2,7.4 3.2,10L6,45.2 8.8,48l5.4,-5.4C17,44.4 20.4,45 24,45c12,0 18,-12 18,-26 0,-5 -0.6,-9.6 -2,-13zM14.6,39.2C19.5,30 26.5,22 35,16.5L34,15C25,20.6 17.8,28.8 13,38z" />
+    </group>
+    <group android:translateX="58" android:translateY="27" android:scaleX="0.95" android:scaleY="0.95">
+        <path android:pathData="M12,2C12.6,7.2 16.8,11.4 22,12C16.8,12.6 12.6,16.8 12,22C11.4,16.8 7.2,12.6 2,12C7.2,11.4 11.4,7.2 12,2Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="2" android:startY="2" android:endX="22" android:endY="22">
+                    <item android:offset="0" android:color="#FF8AB8F0" />
+                    <item android:offset="0.5" android:color="#FFB9A6E6" />
+                    <item android:offset="1" android:color="#FFF0A2AB" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

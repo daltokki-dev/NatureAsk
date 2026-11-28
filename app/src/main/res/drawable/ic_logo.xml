@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NatureAsk 마크: 잎사귀 + 물음표 점. 단색으로도 읽히도록 잎맥을 구멍으로 뚫었다. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp" android:height="28dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="@color/accent" android:fillType="evenOdd"
+        android:pathData="M40,6C22,6 8,16 8,30c0,4 1.2,7.4 3.2,10L6,45.2 8.8,48l5.4,-5.4C17,44.4 20.4,45 24,45c12,0 18,-12 18,-26 0,-5 -0.6,-9.6 -2,-13zM14.6,39.2C19.5,30 26.5,22 35,16.5L34,15C25,20.6 17.8,28.8 13,38z" />
+    <path android:fillColor="@color/accent" android:pathData="M40,40m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+</vector>

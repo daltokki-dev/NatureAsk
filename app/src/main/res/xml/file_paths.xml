@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="camera" path="camera/" />
+    <!-- v08 학습 자료 내보내기(사용자가 공유를 고를 때만 밖으로 나간다) -->
+    <cache-path name="export" path="export/" />
+</paths>

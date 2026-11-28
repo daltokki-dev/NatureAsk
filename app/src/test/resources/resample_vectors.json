@@ -1,0 +1,120 @@
+{
+ "pillow": "12.3.0",
+ "cases": [
+  {
+   "w": 1024,
+   "h": 1365,
+   "kind": "noise",
+   "seed": 1,
+   "sha256": "3929efc4566a8ea1caf6cf73bf3f4c20c63c5ba8f07fb5803099a7432089b52f",
+   "sum": 19195678,
+   "crops3": [
+    "3929efc4566a8ea1caf6cf73bf3f4c20c63c5ba8f07fb5803099a7432089b52f",
+    "574fdccfaa0369248a72561a27796cd39062a9669b1acea0da6905aab25a9f99",
+    "e235b274bd1c035edc4469ff8624c118f1ba4dac1a8c254fbfcc758b8e97d339"
+   ]
+  },
+  {
+   "w": 1365,
+   "h": 1024,
+   "kind": "noise",
+   "seed": 2,
+   "sha256": "afc619792ae78a28085cfe5965662914f54d79f182a4f62a17b3ad01df98d631",
+   "sum": 19182319,
+   "crops3": [
+    "afc619792ae78a28085cfe5965662914f54d79f182a4f62a17b3ad01df98d631",
+    "fbc70d3222278fa6b9dd6159c606b0513829d76858d6fed921335ad4707728a1",
+    "5db33487342231166fa772988de7bd888a2c281c3574ab78cf9cb4b5a586a495"
+   ]
+  },
+  {
+   "w": 1024,
+   "h": 1033,
+   "kind": "stripes",
+   "seed": 3,
+   "sha256": "3cc5b35c2b1637a20aa4cfa7451daa781c344bfa63dbaced662e61c64148dbef",
+   "sum": 17303258,
+   "crops3": [
+    "3cc5b35c2b1637a20aa4cfa7451daa781c344bfa63dbaced662e61c64148dbef",
+    "d54fdeb7e63f7f4457e77001bdaaee3ea00e1c097b951bd464f53d5b01c256b7",
+    "8dfc03ac3135d245d8532e270421e5bcc8b8f1be93ce9adb4b5ce28beb8988d5"
+   ]
+  },
+  {
+   "w": 1530,
+   "h": 2040,
+   "kind": "stripes",
+   "seed": 4,
+   "sha256": "03783f5f4eb3f34c7575cccbaed5b537869d69b630293abb07e7acf92000b7af",
+   "sum": 17302263,
+   "crops3": [
+    "03783f5f4eb3f34c7575cccbaed5b537869d69b630293abb07e7acf92000b7af",
+    "5601ff5d066242e277e18966008fc77ff0f14084daeb9dec92c2f7d7a6415cfa",
+    "0b33b34e1f586c8caed9f5920ebc31f600f5bbbc236a3431ea0dff2d6cbb224e"
+   ]
+  },
+  {
+   "w": 300,
+   "h": 300,
+   "kind": "noise",
+   "seed": 5,
+   "sha256": "50a14dd08d26fd3cb17c2cd08c36644f37d0e0fa09a524ba48e953d11d1037df",
+   "sum": 19184397,
+   "crops3": [
+    "50a14dd08d26fd3cb17c2cd08c36644f37d0e0fa09a524ba48e953d11d1037df"
+   ]
+  },
+  {
+   "w": 200,
+   "h": 150,
+   "kind": "noise",
+   "seed": 6,
+   "sha256": "9a4636f427c1e00035f1f668f1fee41d5f56a1cb94c14e454f234a56fdd6b5fd",
+   "sum": 19211378,
+   "crops3": [
+    "9a4636f427c1e00035f1f668f1fee41d5f56a1cb94c14e454f234a56fdd6b5fd",
+    "b664dd2a3f5a7f9df5c44acc6610ec88b5c9ca82f5200910fe8f86f21b8c0cbe",
+    "cc967c1f127e40522ae11b672646abd84d67a9dee14cde7bfe62970ebfe8ff94"
+   ]
+  },
+  {
+   "w": 255,
+   "h": 400,
+   "kind": "stripes",
+   "seed": 7,
+   "sha256": "257231bf7ce19a6cf7915239d9218fca1c35ec9b4c8833e004789413b575431a",
+   "sum": 17299105,
+   "crops3": [
+    "257231bf7ce19a6cf7915239d9218fca1c35ec9b4c8833e004789413b575431a",
+    "f0219f1217b45e2bc65d740028dba618cf5068c203c474c7da4bf23d63cfff32",
+    "4527f0d39dab347a9904fb1164ce88edd9f351c7ebb268afa2b6eb1a717fca6b"
+   ]
+  },
+  {
+   "w": 1080,
+   "h": 1920,
+   "kind": "mix",
+   "seed": 8,
+   "sha256": "0741be58f19474dc972790071d0965a6ed39f86de80d14bc8fe7f009f9512d03",
+   "sum": 22041394,
+   "crops3": [
+    "0741be58f19474dc972790071d0965a6ed39f86de80d14bc8fe7f009f9512d03",
+    "6c910c7e261b0170893a6c20740abbdc82957cb5baf08f5f2fddc9d94b102cc3",
+    "b539db2aff266ac05865618cdac0b88d5afd06c0e549bc4fd9840c9ff940ee55"
+   ]
+  },
+  {
+   "w": 1531,
+   "h": 1020,
+   "kind": "noise",
+   "seed": 9,
+   "sha256": "38687137f64f13311714d1636fefaa2cafbbf70f0ee90940dda26525ae8a28e6",
+   "sum": 19187466,
+   "crops3": [
+    "38687137f64f13311714d1636fefaa2cafbbf70f0ee90940dda26525ae8a28e6",
+    "38166f444f9ae9d227aa6a06bad2dc0eaab02bd223ed559e30052e129be138cb",
+    "300fb1d52b8756f19d8417254f38c3b3d5192edd7f57b5f3f7a97d1d8d968d58"
+   ]
+  }
+ ]
+}

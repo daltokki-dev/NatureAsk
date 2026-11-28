@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1513</color>
+    <color name="surface">#18201D</color>
+    <color name="hairline">#2A3330</color>
+
+    <color name="ink">#E8EDEA</color>
+    <color name="ink_muted">#A3AEA9</color>
+    <color name="ink_faint">#8D9893</color>
+
+    <color name="accent">#7FC4A6</color>
+    <color name="accent_soft">#22332C</color>
+    <color name="on_accent">#0F1513</color>
+
+    <color name="ai_badge">#9DB6F2</color>
+    <color name="ai_badge_soft">#1E2740</color>
+    <color name="warn_bg">#2E2414</color>
+    <color name="warn_ink">#F2CF8D</color>
+    <color name="warn_line">#5A4520</color>
+
+    <!-- Gemini gradient: used only on AI elements (sparkle, camera ring, AI chip, "checking" shimmer) -->
+    <color name="gem_1">#4796E3</color>
+    <color name="gem_2">#9177C7</color>
+    <color name="gem_3">#CA6673</color>
+    <color name="scrim_end">#CC000000</color>
+    <color name="dialog_bg">#1B2622</color>
+</resources>

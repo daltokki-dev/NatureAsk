@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NatureAsk" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.NatureAsk.Dialog</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.NatureAsk.Dialog</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+    </style>
+
+    <style name="Theme.NatureAsk" parent="Base.Theme.NatureAsk" />
+</resources>

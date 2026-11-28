@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  allowBackup="false" 라서 실제로는 적용되지 않는다. 나중에 백업을 켜더라도
+  도감 사진·기록이 실수로 나가지 않도록 제외 규칙을 미리 둔다. (API 30 이하 경로)
+-->
+<full-backup-content>
+    <exclude domain="database" path="." />
+    <exclude domain="file" path="dex/" />
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>

@@ -1,0 +1,6 @@
+scientific,aliases
+# v10 다른 이름(별명·유통명·다른 표기). | 로 구분. 앱 검색(assets/names/aliases.tsv)과 서버 이름 연결 검색에 쓴다.
+# 서버 관리 화면 '이름 연결 CSV' 로 받은 연결도 여기에 옮겨 적고 build_aliases.py 를 다시 돌린다(앱 업데이트 때).
+# 팩에 한국어 이름이 없는 종의 이름도 여기에 적으면 검색된다(화면 표시 이름은 팩을 다시 만들 때 바뀐다).
+Juniperus chinensis,향나무
+Ficus benghalensis,벵갈고무나무|벵골고무나무

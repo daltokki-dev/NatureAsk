@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Surface -->
+    <color name="bg">#F7F8F6</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="hairline">#E1E5E1</color>
+
+    <!-- Text -->
+    <color name="ink">#16201C</color>
+    <color name="ink_muted">#6B7873</color>
+    <color name="ink_faint">#7E8984</color>
+
+    <!-- Accent: pine (Luna Talk 와 같은 계열) -->
+    <color name="accent">#1F4D3D</color>
+    <color name="accent_soft">#E4EDE7</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <!-- AI 표시, 안전 경고 -->
+    <color name="ai_badge">#3B5BA9</color>
+    <color name="ai_badge_soft">#E6ECF8</color>
+    <color name="warn_bg">#FFF4E0</color>
+    <color name="warn_ink">#7A4B00</color>
+    <color name="warn_line">#F1D29A</color>
+
+    <!-- Gemini gradient: used only on AI elements (sparkle, camera ring, AI chip, "checking" shimmer) -->
+    <color name="gem_1">#4796E3</color>
+    <color name="gem_2">#9177C7</color>
+    <color name="gem_3">#CA6673</color>
+    <color name="scrim_end">#CC000000</color>
+    <color name="dialog_bg">#FFFFFF</color>
+</resources>

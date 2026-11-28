@@ -1,0 +1,89 @@
+{
+ "format": 1,
+ "pack_id": "kr-plantae",
+ "version": "2026.11.10.2",
+ "region": "KR",
+ "taxon_group": "plantae",
+ "model": {
+  "id": "bioclip-2.5-mobile-fastvit@f16w:0ac63d35d6ce",
+  "embedding_dim": 1024,
+  "input": {
+   "size": 224,
+   "resize_short": 255,
+   "layout": "NCHW",
+   "range": "0..1"
+  }
+ },
+ "species_count": 7943,
+ "files": {
+  "text_table": "text_table.f16.bin",
+  "species": "species.jsonl",
+  "details": "details.jsonl",
+  "prior": "prior_cell_month.bin",
+  "coarse_table": "coarse_table.f16.bin"
+ },
+ "prior": {
+  "lat0": 33.0,
+  "lon0": 124.0,
+  "grid_deg": 1.0,
+  "rows": 6,
+  "cols": 8,
+  "step": 0.1,
+  "cells_with_data": 42,
+  "cultivated_logp": -10.0,
+  "cultivated_species": 1147,
+  "cultivated_max_wild": 10
+ },
+ "coarse": {
+  "classes": [
+   "plant",
+   "insect",
+   "bird",
+   "fungus",
+   "mammal",
+   "other_life",
+   "not_life"
+  ],
+  "target": "plant"
+ },
+ "scoring": {
+  "top_k": 25,
+  "temperature": 0.03,
+  "coarse_temperature": 0.03,
+  "beta": 0.5,
+  "prior_floor": -12.0,
+  "crops": 3,
+  "knn": null
+ },
+ "thresholds": {
+  "species": 0.85,
+  "genus": 0.6,
+  "family": 0.5
+ },
+ "ood": {
+  "min_top_sim": 0.0,
+  "coarse_min_prob": 0.7
+ },
+ "refs": {
+  "weight_text": 0.8,
+  "min_photos": 5,
+  "species_with_refs": 3039,
+  "photos": 25386,
+  "source": "iNaturalist observations (research grade; cultivated species: captive observations with agreeing IDs), photo licenses CC0 / CC BY"
+ },
+ "tuned": false,
+ "sources": {
+  "taxonomy": "GBIF Backbone Taxonomy",
+  "occurrences": "GBIF.org occurrence search, country=KR, built 2026-11-10",
+  "names": "GBIF vernacular names",
+  "text_encoder": "imageomics/bioclip-2.5-vith14 (MIT)",
+  "reference_photos": "iNaturalist observers, CC0 / CC BY (list: refs_attribution.csv)"
+ },
+ "sha256": {
+  "text_table.f16.bin": "d7aa171297018f34ae919e708f9258861c82045642b71723682026a3929cc56f",
+  "species.jsonl": "abaae978fb2dcd7e20242792243e5d20d52cd1f0697d95de18ed8e5eda16f4fb",
+  "details.jsonl": "de0e0e1c3acbdb73772f64795422ae07b80f9d2a1fb509b05d5bd619ae639941",
+  "prior_cell_month.bin": "1564ce16a3240121ce3b51b604358264fd4862aa3e5255e077e2e1d5f96b2fa0",
+  "coarse_table.f16.bin": "7845c0d079b12b3d67e2c96971bc72b9197c549aafe5fe3e2c5b9af67750e53b"
+ }
+}

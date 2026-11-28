@@ -1,0 +1,118 @@
+scientific,ko,group
+# 국내에서 흔히 파는 실내·재배 식물(v06). 한글 이름은 유통명. 학명은 cultivated_species.py 가 GBIF 정명으로 맞춘다.
+# 한글 이름이 확실하지 않은 품종은 학명을 그대로 읽은 이름으로 적었다. 오너 확인 대상.
+Monstera deliciosa,몬스테라,실내
+Monstera adansonii,몬스테라 아단소니,실내
+Dracaena trifasciata,산세베리아,실내
+Dracaena angolensis,스투키,실내
+Epipremnum aureum,스킨답서스,실내
+Ficus elastica,인도고무나무,실내
+Ficus benjamina,벤자민고무나무,실내
+Ficus benghalensis,뱅갈고무나무,실내
+Ficus altissima,알티시마고무나무,실내
+Ficus lyrata,떡갈잎고무나무,실내
+Ficus microcarpa,인삼벤자민(가쥬마루),실내
+Zamioculcas zamiifolia,금전수,실내
+Spathiphyllum wallisii,스파티필름,실내
+Heptapleurum arboricola,홍콩야자,실내
+Dypsis lutescens,아레카야자,실내
+Rhapis excelsa,관음죽,실내
+Chamaedorea elegans,테이블야자,실내
+Phoenix roebelenii,피닉스야자,실내
+Howea forsteriana,켄차야자,실내
+Pachira aquatica,파키라,실내
+Dracaena fragrans,행운목,실내
+Dracaena sanderiana,개운죽,실내
+Dracaena reflexa,드라세나 레플렉사,실내
+Chlorophytum comosum,접란,실내
+Hedera helix,아이비,실내
+Nephrolepis exaltata,보스턴고사리,실내
+Nephrolepis cordifolia,더피고사리,실내
+Asplenium nidus,아비스(파초일엽),실내
+Platycerium bifurcatum,박쥐란,실내
+Adiantum raddianum,아디안텀,실내
+Phlebodium aureum,블루스타고사리,실내
+Cupressus macrocarpa,율마,실내
+Aglaonema commutatum,아글라오네마,실내
+Dieffenbachia seguine,디펜바키아,실내
+Syngonium podophyllum,싱고니움,실내
+Philodendron hederaceum,필로덴드론 스캔던스,실내
+Thaumatophyllum bipinnatifidum,셀로움,실내
+Alocasia macrorrhizos,알로카시아,실내
+Hoya carnosa,호야,실내
+Radermachera sinica,녹보수,실내
+Heteropanax fragrans,해피트리,실내
+Strelitzia reginae,극락조화,실내
+Strelitzia nicolai,스트렐리치아 니콜라이,실내
+Codiaeum variegatum,크로톤,실내
+Goeppertia orbifolia,칼라데아 오르비폴리아,실내
+Goeppertia makoyana,칼라데아 마코야나,실내
+Maranta leuconeura,마란타,실내
+Pilea peperomioides,필레아 페페로미오이데스,실내
+Peperomia obtusifolia,페페로미아,실내
+Anthurium andraeanum,안스리움,실내
+Phalaenopsis amabilis,호접란,실내
+Guzmania lingulata,구즈마니아,실내
+Tillandsia usneoides,수염틸란드시아,실내
+Tillandsia ionantha,틸란드시아 이오난사,실내
+Muehlenbeckia complexa,트리안,실내
+Hydrocotyle verticillata,워터코인,실내
+Asparagus setaceus,아스파라거스 고사리,실내
+Streptocarpus ionanthus,아프리칸바이올렛,실내
+Cyclamen persicum,시클라멘,실내
+Begonia cucullata,사철베고니아,실내
+Begonia rex,렉스베고니아,실내
+Oxalis triangularis,사랑초,실내
+Zantedeschia aethiopica,칼라,실내
+Clivia miniata,군자란,실내
+Euphorbia pulcherrima,포인세티아,실내
+Schlumbergera truncata,게발선인장,다육
+Crassula ovata,염좌,다육
+Aloe vera,알로에 베라,다육
+Haworthiopsis attenuata,하월시아 아테누아타,다육
+Haworthia cymbiformis,하월시아 쉼비포르미스,다육
+Graptopetalum paraguayense,그랍토페탈룸 파라과옌세,다육
+Echeveria elegans,에케베리아 엘레강스,다육
+Echeveria secunda,에케베리아 세쿤다,다육
+Echeveria agavoides,에케베리아 아가보이데스,다육
+Echeveria pulvinata,에케베리아 풀비나타,다육
+Echeveria derenbergii,에케베리아 데렌베르기,다육
+Sedum morganianum,세덤 모르가니아눔,다육
+Kalanchoe blossfeldiana,칼랑코에,다육
+Kalanchoe tomentosa,월토이,다육
+Curio rowleyanus,녹영,다육
+Euphorbia milii,꽃기린,다육
+Kroenleinia grusonii,금호선인장,다육
+Opuntia microdasys,토끼귀선인장,다육
+Salvia rosmarinus,로즈마리,허브
+Lavandula angustifolia,라벤더,허브
+Lavandula dentata,프렌치라벤더,허브
+Mentha suaveolens,애플민트,허브
+Mentha spicata,스피어민트,허브
+Ocimum basilicum,바질,허브
+Plectranthus amboinicus,장미허브,허브
+Thymus vulgaris,타임,허브
+Salvia officinalis,세이지,허브
+Melissa officinalis,레몬밤,허브
+Pelargonium zonale,제라늄,화초
+Pelargonium graveolens,구문초,화초
+Citrus limon,레몬나무,과수
+Murraya paniculata,오렌지자스민,화초
+Gardenia jasminoides,치자나무,화초
+Olea europaea,올리브나무,과수
+Ficus carica,무화과나무,과수
+Vaccinium corymbosum,블루베리,과수
+Eucalyptus gunnii,유칼립투스 군니,실내
+Eucalyptus cinerea,유칼립투스 시네레아,실내
+Hydrangea macrophylla,수국,화초
+Tulipa gesneriana,튤립,화초
+Hyacinthus orientalis,히아신스,화초
+Tagetes erecta,아프리카메리골드,화초
+Tagetes patula,프렌치메리골드,화초
+Gomphrena globosa,천일홍,화초
+Impatiens walleriana,임파첸스,화초
+Petunia integrifolia,페튜니아,화초
+Dianthus caryophyllus,카네이션,화초
+Chrysanthemum morifolium,국화,화초
+Bougainvillea glabra,부겐빌레아,화초
+Rhododendron simsii,서양철쭉,화초

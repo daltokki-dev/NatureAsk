@@ -1,0 +1,366 @@
+<resources>
+    <string name="app_name" translatable="false">NatureAsk</string>
+    <string name="app_logo_desc">NatureAsk logo</string>
+    <string name="more_desc">More</string>
+    <string name="back_desc">Back</string>
+
+    <!-- Home -->
+    <string name="home_title">What plant\nis this?</string>
+    <string name="btn_camera">Take a photo</string>
+    <string name="btn_gallery">Gallery</string>
+    <string name="btn_dex">Field guide</string>
+    <string name="home_footer">AI can be wrong. Never eat a plant based on it.</string>
+    <string name="version_info">NatureAsk %1$s · build %2$d</string>
+    <string name="status_loading">Preparing the AI…</string>
+    <string name="status_failed">The offline AI could not start. Please reinstall the app.</string>
+    <string name="note_plant_only">Identified as a plant. If this is an insect, bird or mushroom, the name is wrong.</string>
+    <string name="status_ready">%1$s</string>
+    <string name="no_camera_app">No camera app found.</string>
+
+
+    <!-- Menu -->
+    <string name="menu_pack">Region pack</string>
+    <string name="menu_about">Open source &amp; data sources</string>
+
+    <!-- Result -->
+    <string name="identify_failed">Could not identify this photo.</string>
+    <string name="ai_badge" translatable="false">AI</string>
+    <string name="ai_confidence">AI confidence %1$d%%</string>
+    <string name="level_species">Species</string>
+    <string name="level_genus">Genus</string>
+    <string name="level_family">Family</string>
+    <string name="level_group">Group</string>
+    <string name="level_not_life">Not a living thing</string>
+    <string name="genus_of">Genus %1$s</string>
+    <string name="family_of">Family %1$s</string>
+    <string name="group_plant">Plant</string>
+    <string name="group_insect">Insect</string>
+    <string name="group_bird">Bird</string>
+    <string name="group_fungus">Mushroom / fungus</string>
+    <string name="group_mammal">Mammal</string>
+    <string name="group_other_life">Other living thing</string>
+    <string name="not_life_title">This does not look like a living thing</string>
+    <string name="msg_genus">The AI is not sure of the exact species, so it answers only up to the genus.</string>
+    <string name="msg_family">The AI is not sure of the species or genus, so it answers only up to the family.</string>
+    <string name="msg_group">The AI could not narrow this down. Asking a person is the best next step.</string>
+    <string name="msg_low_similarity">This may be a species that is not in the current pack. Asking a person is the best next step.</string>
+    <string name="msg_other_group">This group is not supported by the offline AI yet. Ask a person to identify it.</string>
+    <string name="msg_not_life">Try again with the plant or animal clearly in the middle of the photo.</string>
+    <string name="safety_title">Never eat or use it based on this result</string>
+    <string name="safety_body">Do not decide whether a plant, berry or mushroom is edible or medicinal from this app. Mistakes can be fatal.</string>
+    <string name="note_protected">This may be a protected species. Please do not share its location.</string>
+    <string name="candidates_title">Top matches</string>
+    <string name="percent" translatable="false">%1$d%%</string>
+    <string name="btn_dispute">Wrong?</string>
+    <string name="disputed_done">Marked as wrong</string>
+    <string name="disputed_short">marked wrong</string>
+    <string name="dispute_saved">Saved on this phone.</string>
+    <string name="result_footer">%1$s · %2$d ms · AI result</string>
+    <string name="btn_more_photo">Add a photo</string>
+    <string name="answer_unsure_more">Not sure · add a close-up of a leaf or flower</string>
+    <string name="answer_unsure">Not sure</string>
+    <string name="more_photo_title">One more photo of the same plant</string>
+    <string name="more_photo_message">Take a different part (leaves up close, flowers, fruit, stem). Both photos are combined for a more accurate result.</string>
+    <string name="more_photo_camera">Take a photo</string>
+    <string name="more_photo_gallery">Choose from gallery</string>
+    <string name="two_photo_note">Result from 2 photos combined.</string>
+
+    <!-- Species detail (v04) -->
+    <string name="see_details">See photos and details ›</string>
+    <string name="result_shoot_tip">To narrow it down, take a close-up of the leaves, flowers or fruit. For trees, get a few leaves large in the frame.</string>
+    <string name="candidates_hint">Tap a candidate to compare photos and read about it.</string>
+    <string name="picked_short">My pick</string>
+    <string name="detail_title">Species details</string>
+    <string name="detail_taxonomy">Family %1$s · Genus %2$s</string>
+    <string name="korea_very_common">Very common in this region</string>
+    <string name="korea_common">Common in this region</string>
+    <string name="korea_sometimes">Sometimes seen in this region</string>
+    <string name="korea_rare">Rare in this region</string>
+    <string name="korea_none">Rarely recorded in this region</string>
+    <string name="korea_cultivated">Cultivated / houseplant</string>
+    <string name="my_photo">My photo</string>
+    <string name="detail_loading">Loading description…</string>
+    <string name="detail_offline">Connect to the internet to see the description and photos.</string>
+    <string name="detail_no_wiki">No description is available for this species yet.</string>
+    <string name="detail_no_photos">No photos of this species yet. Connect to the internet if photos do not appear.</string>
+    <string name="detail_filtered">For safety, parts about eating it or using it as medicine are not shown.</string>
+    <string name="detail_source_ko">Source: Korean Wikipedia · CC BY-SA 4.0 · Open original ›</string>
+    <string name="detail_source_en">Source: English Wikipedia · CC BY-SA 4.0 · Open original ›</string>
+    <string name="photo_credit" translatable="false">© %1$s · %2$s · %3$s</string>
+    <string name="btn_pick">This candidate is right</string>
+    <string name="picked">Marked as my pick</string>
+    <string name="pick_saved">Saved as your pick. The AI result is kept as it is.</string>
+    <string name="pick_note">Your pick is saved only on this phone and does not change the AI result.</string>
+
+    <!-- Dex -->
+    <string name="dex_title">My field guide</string>
+    <string name="dex_empty">Nothing here yet. Identify a photo and it will be saved here, only on this phone.</string>
+    <string name="dex_unknown">Not identified</string>
+    <string name="dex_delete_confirm">Delete this record and photo?</string>
+    <string name="delete">Delete</string>
+
+    <!-- Pack -->
+    <string name="pack_title" translatable="false">%1$s · %2$s</string>
+
+    <!-- Eval -->
+
+    <!-- About -->
+    <string name="about_text">NatureAsk identifies plants with a hybrid AI pipeline built on Firebase AI Logic.\n\n1) An on-device classifier (BioCLIP) suggests candidates from the region pack.\n2) Gemini Nano on the phone checks the answer against the photo, with a “none of these” option. This check never leaves the phone.\n3) Hard cases go to cloud Gemini for a closer look; easy cases stay on the phone. A plant this phone has learned is answered at once, without any AI call. Without internet, or when the cloud’s daily limit is reached, Gemini Nano answers instead and the result is marked “Not sure”.\n\nPrivacy: a cloud check sends the photo (without location) to Google’s Gemini API through Firebase. Turn off “Use cloud AI” in the menu to keep every check on the phone. Photos and history otherwise stay on the phone. The app does not use location.\n\nModel\n• BioCLIP 2.5 Mobile (FastViT student) by Nate Hamilton — MIT License. huggingface.co/crazedcodernate/bioclip-2.5-mobile-fastvit\n• Text encoder for species labels: BioCLIP 2.5 by the Imageomics Institute — MIT License.\n• Built on OpenCLIP (MIT) and timm (Apache-2.0).\n\nData\n• Taxonomy, common names and occurrence counts: GBIF.org (GBIF Backbone Taxonomy). Common names are used under their source licenses.\n• Species details (shown online): text from Wikipedia (CC BY-SA 4.0); photos from iNaturalist observers (CC0 / CC BY) and Wikimedia Commons, credited on each photo.\n• Sample photos (menu → Try a sample photo): Justine Anderson (CC BY 4.0), Damien Wallace (CC0), Angus Campbell (CC BY 4.0), via iNaturalist.\n• Plant names are matched to current names with GBIF (the name only, never the photo).\n• Korea pack reference embeddings: photos by iNaturalist observers (CC0 / CC BY); no photos are included in the app.\n\nSoftware\n• Firebase AI Logic, Firebase App Check, Gemini Nano (Android AICore) — Google.\n• ONNX Runtime — MIT License, Microsoft.\n• AndroidX, Material Components — Apache-2.0.\n\nAI results can be wrong. Never decide edibility, toxicity or medicinal use from this app.</string>
+
+    <!-- v08 두 후보 답 · 사용자 정답 · 학습 자료 -->
+    <string name="level_pair">2 candidates</string>
+    <string name="pair_title">%1$s or %2$s</string>
+    <string name="ai_confidence_pair">AI confidence %1$d%% (both candidates)</string>
+    <string name="msg_pair">The AI could not tell which of the two it is. Tap a candidate to compare photos, then pick the right one.</string>
+    <string name="pair_meta">AI %1$d%% · tap to compare photos</string>
+    <string name="pair_pick">This one</string>
+    <string name="pair_picked">Picked ✓</string>
+    <string name="pair_none">Neither · pick another name</string>
+    <string name="user_answer">My answer: %1$s</string>
+    <string name="user_answer_text">Name I entered: %1$s</string>
+    <string name="user_answer_confirm">Marked the AI answer as right</string>
+    <string name="user_answer_none">Marked as not the AI answer (name unknown)</string>
+    <string name="user_answer_change">Change</string>
+    <string name="btn_confirm">The AI is right</string>
+    <string name="label_saved">Saved. This phone will remember it.</string>
+    <string name="label_saved_none">Saved as name unknown.</string>
+    <string name="picker_title">Pick a name</string>
+    <string name="picker_hint">Search by name or scientific name</string>
+    <string name="picker_note">Not in the list? Tap the last line to save the name as you typed it (trade or cultivar names are fine).</string>
+    <string name="picker_unknown">I don\'t know</string>
+    <string name="picker_free_text">Save as “%1$s”</string>
+    <string name="picker_free_text_sub">Name not in the list</string>
+    <string name="picker_title_answer">Answer with a name</string>
+    <string name="picker_hint_answer">Name, scientific name, genus or family</string>
+    <string name="picker_note_answer">Not in the list? Tap the last line to answer with the name as typed. Not sure of the species? A genus or family is fine.</string>
+    <string name="picker_none">None of the AI candidates</string>
+    <string name="picker_genus_sub">Genus only (species unknown)</string>
+    <string name="picker_family_sub">Family only</string>
+    <string name="picker_alias">Also called %1$s</string>
+    <string name="picker_similar">Similar name</string>
+    <string name="name_genus">%1$s (genus)</string>
+    <string name="name_family">%1$s (family)</string>
+    <string name="dispute_saved_title">Marked as wrong</string>
+    <string name="dispute_ask_name">If you know the right name, pick it. It helps improve the AI.</string>
+    <string name="dispute_pick_name">Pick a name</string>
+    <string name="later">Later</string>
+
+    <!-- v09 사람에게 묻기 서버 · 질문·답변 -->
+    <string-array name="report_reasons">
+        <item>Shows a person\'s face</item>
+        <item>Inappropriate photo</item>
+        <item>Ads or spam</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- v12 하이브리드 AI 확인(Firebase AI Logic: 기기 안 Gemini Nano + 클라우드 Gemini) -->
+    <string name="hybrid_title">Hybrid AI check</string>
+    <string name="hybrid_badge_device">On-device · Gemini Nano</string>
+    <string name="hybrid_badge_cloud">Cloud · Gemini</string>
+    <string name="hybrid_agree">Same answer: %1$s</string>
+    <string name="hybrid_other">Picked a different candidate: %1$s</string>
+    <string name="hybrid_pair_pick">Leans toward %1$s</string>
+    <string name="hybrid_lean">Closest candidate: %1$s</string>
+    <string name="hybrid_none">None of the candidates seems to match.</string>
+    <string name="hybrid_unclear">The answer could not be read.</string>
+    <string name="hybrid_meta_device">%1$s s · on this phone, no internet used</string>
+    <string name="hybrid_meta_cloud_fallback">%1$s s · no on-device model on this phone, so the cloud checked it</string>
+    <string name="hybrid_meta_cloud">%1$s s · cloud</string>
+    <string name="hybrid_meta_offline_fallback">%1$s s · no internet, so the on-device AI answered</string>
+    <string name="hybrid_matches_candidate">Same as candidate %1$d: %2$s</string>
+    <string name="hybrid_not_in_candidates">Not among the app’s candidates.</string>
+    <string name="hybrid_lookalikes">Look-alikes: %1$s</string>
+    <string name="hybrid_ask_cloud">Ask cloud AI for details ›</string>
+    <string name="hybrid_ask_cloud_escalate">Ask cloud AI for a closer look ›</string>
+    <string name="hybrid_retry">Try the cloud check again ›</string>
+    <string name="hybrid_device_unavailable">The on-device AI (Gemini Nano) is not available on this phone.</string>
+    <string name="hybrid_quota">Cloud Gemini’s daily limit is reached. Please try again later.</string>
+    <string name="hybrid_verify_failed">The AI check failed.</string>
+    <string name="hybrid_expert_failed">The cloud check failed. Check the internet connection.</string>
+    <string name="hybrid_privacy">Checks on the phone stay on the phone. A cloud check sends this photo (without location) to Google Gemini. You can turn cloud checks off in the menu.</string>
+    <string name="menu_language">Language / 언어</string>
+    <string name="menu_cloud_ai">Use cloud AI</string>
+    <string name="cloud_ai_on">Cloud AI on: hard cases also get a cloud Gemini check.</string>
+    <string name="cloud_ai_off">Cloud AI off: only Gemini Nano on this phone is used. Photos stay on the phone.</string>
+    <string name="hybrid_consent_title">Turn cloud AI back on?</string>
+    <string name="hybrid_consent_message">For a closer look, this photo is sent to Google’s Gemini API through Firebase and analyzed there. Location data is not sent. The Gemini API terms of Google apply.\n\nChecks by the on-device AI never leave the phone.\n\nCloud AI is off now. Turn it on?</string>
+    <string name="hybrid_checking_elapsed">Checking the answer with the on-device AI… %1$d s</string>
+    <string name="hybrid_expert_running_elapsed">Cloud AI is taking a closer look… %1$d s</string>
+    <string name="hybrid_timeout">The AI took too long to answer. Please try again.</string>
+    <string name="hybrid_consent_ok">Turn on</string>
+
+    <!-- Hackathon build: 3-step hybrid flow, region packs, Gemini Nano status -->
+    <string name="step1_title">STEP 1 · On-device classifier</string>
+    <string name="step2_title">STEP 2 · Quick check</string>
+    <string name="step3_title">STEP 3 · Closer look</string>
+    <string name="nano_ready">Gemini Nano ready</string>
+    <string name="nano_downloading">Gemini Nano downloading</string>
+    <string name="nano_downloadable">Gemini Nano downloadable</string>
+    <string name="nano_unavailable">Cloud Gemini checks</string>
+    <string name="pack_choice">%1$s · %2$s species</string>
+    <string name="pack_switched">Now using %1$s</string>
+
+    <!-- Second opinion when Gemini Nano and cloud Gemini both answered -->
+    <string name="hybrid_both_agree">✓ Both AIs agree: Gemini Nano on the phone and Gemini in the cloud picked the same plant.</string>
+    <string name="hybrid_both_consistent">✓ Consistent: Gemini Nano found none of the quick candidates fit, and the cloud named a different plant.</string>
+    <string name="hybrid_nano_other">⚠ The AIs disagree: Gemini Nano on the phone picked %1$s. Compare the look-alikes before trusting either answer.</string>
+    <string name="hybrid_nano_none">⚠ The AIs disagree: Gemini Nano on the phone thought none of the candidates fit. Compare the photo with the cloud’s answer.</string>
+
+    <!-- Lite result screen -->
+    <string name="safety_short">Never eat or use a plant based on this.</string>
+    <string name="cand_ai_desc">Picked by Gemini</string>
+    <string name="details_show">Details</string>
+    <string name="details_hide">Hide details</string>
+    <string name="details_learned">Matched a plant this phone learned (%1$d%% similar).</string>
+    <string name="details_nano">Gemini Nano: %1$s · %2$s s</string>
+    <string name="details_cloud">Cloud Gemini: %1$s s</string>
+    <string name="verdict_unclear">unclear</string>
+    <string name="verdict_none">none of these</string>
+    <string name="chip_step1">On-device AI</string>
+    <string name="chip_checking_nano">Gemini Nano checking… %1$ds</string>
+    <string name="chip_checking_cloud">Cloud Gemini checking… %1$ds</string>
+    <string name="chip_checking_both">Gemini Nano + cloud checking… %1$ds</string>
+    <string name="chip_nano">✦ Gemini Nano · %1$s s</string>
+    <string name="chip_cloud">✦ Cloud Gemini · %1$s s</string>
+    <string name="chip_offline">✦ Gemini Nano (offline) · %1$s s</string>
+    <string name="chip_nano_unsure">Gemini Nano: not sure</string>
+    <string name="chip_confirmed">✓ Confirmed on phone</string>
+    <string name="chip_agree">✓ Nano agrees</string>
+    <string name="chip_consistent">✓ Nano consistent</string>
+    <string name="chip_disagree">⚠ Nano disagrees</string>
+    <string name="chip_learned_settled">Learned · no cloud needed</string>
+    <string name="chip_taught">Phone learned it</string>
+    <string name="chip_err_device">Gemini Nano not on this phone</string>
+    <string name="chip_err_quota">Cloud limit reached</string>
+    <string name="chip_err_timeout">Timed out</string>
+    <string name="chip_err">Check failed</string>
+    <string name="action_ask_cloud">☁ Cloud Gemini</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_remember">Remember on this phone ›</string>
+
+    <!-- Learning loop: the cloud teaches, the phone learns -->
+    <string name="menu_learned">What this phone learned</string>
+    <string name="learn_status">Learned %1$s · %2$s</string>
+    <plurals name="learn_saved">
+        <item quantity="one">%d cloud call saved</item>
+        <item quantity="other">%d cloud calls saved</item>
+    </plurals>
+    <plurals name="learn_plants">
+        <item quantity="one">%d plant</item>
+        <item quantity="other">%d plants</item>
+    </plurals>
+    <plurals name="learn_tips_used">
+        <item quantity="one">Used %d note the cloud taught this phone</item>
+        <item quantity="other">Used %d notes the cloud taught this phone</item>
+    </plurals>
+    <string name="learn_match">Learned on this phone: %1$d%% match with a plant confirmed on %2$s.</string>
+    <string name="learn_settled">Learned on this phone: %1$d%% match with a plant confirmed on %2$s. Gemini Nano agreed, so this was settled on the phone. No cloud call needed.</string>
+    <string name="learn_match_rejected">Looks like a plant this phone learned (%1$d%% match), but Gemini Nano disagreed, so a closer look is needed.</string>
+    <string name="learn_taught">Your phone learned this plant. Next time a photo like this can be settled on the phone.</string>
+    <string name="learn_remember">Remember “%1$s” on this phone ›</string>
+    <string name="msg_learned">Matched a plant this phone learned from an earlier check.</string>
+    <string name="learn_dialog_intro">When cloud Gemini confirms a plant, this phone keeps the photo’s features (not the photo) and the cloud’s tips for telling look-alikes apart. Next time, the on-device AI uses them, so the same plant can be settled without a cloud call. Everything stays on this phone.</string>
+    <string name="learn_dialog_saved">Identifications settled on the phone with what it learned: %1$d</string>
+    <string name="learn_dialog_empty">Nothing learned yet. Identify a plant and let the cloud take a closer look.</string>
+    <string name="learn_dialog_row">%1$s · %2$d photo(s) · %3$s</string>
+    <string name="learn_dialog_hint">tip saved</string>
+    <string name="learn_ev_cloud_nano">cloud + Gemini Nano agreed</string>
+    <string name="learn_ev_cloud">confirmed by cloud</string>
+    <string name="learn_ev_user">confirmed by you</string>
+    <string name="learn_forget_all">Forget all</string>
+    <string name="learn_forget_confirm">Forget everything this phone learned? Your field guide records are kept.</string>
+    <string name="cand_pick_desc">Pick as my answer</string>
+    <string name="cand_ai_chip">✦ AI</string>
+    <string name="cand_mine_chip">My answer</string>
+    <string name="cand_none">None of these</string>
+    <string name="cand_pick_hint">Tap a circle to pick the right one.</string>
+    <string name="cand_from_cloud">Cloud</string>
+    <string name="ask_link">Ask</string>
+    <string name="ask_title">Ask about %1$s</string>
+    <string name="ask_hint">Ask a question</string>
+    <string name="ask_send">Send</string>
+    <string name="ask_q_pets">Is it safe for pets?</string>
+    <string name="ask_q_care">How do I care for it?</string>
+    <string name="ask_q_toxic">Which parts are toxic?</string>
+    <string name="ask_failed">Couldn’t answer right now. Try again.</string>
+    <string name="chip_err_cloud">Cloud Gemini unavailable</string>
+    <string name="ask_quota">Cloud Gemini’s daily limit is reached. Please try again later.</string>
+    <string name="cloud_toast_quota">Cloud Gemini’s daily limit is reached. Showing what the phone can tell.</string>
+    <string name="ask_no_card">This phone has no info on this plant yet. Connect to the internet once and it will be saved for offline questions.</string>
+    <string name="ask_no_nano">This phone has no Gemini Nano, so questions need the internet.</string>
+    <string name="ask_meta_device">✦ Gemini Nano on this phone · works offline · %1$s s</string>
+    <string name="ask_meta_cloud">✦ Cloud Gemini · %1$s s</string>
+    <string name="who_cats">cats</string>
+    <string name="who_dogs">dogs</string>
+    <string name="who_children">children</string>
+    <string name="who_sep">", "</string>
+    <string name="risk_line">⚠ Toxic to %1$s</string>
+    <string name="risk_line_mild">⚠ Mildly toxic to %1$s</string>
+    <string name="level_toxic">toxic</string>
+    <string name="level_mild">mildly toxic</string>
+    <string name="level_safe">safe</string>
+    <string name="level_unknown">unknown</string>
+    <string name="card_safety">Pets and children: cats %1$s · dogs %2$s · children %3$s</string>
+    <string name="card_care">Care: %1$s · %2$s</string>
+    <string name="card_note">AI-generated info. If a pet ate it, call a vet or the ASPCA Animal Poison Control: https://www.aspca.org/pet-care/animal-poison-control</string>
+    <string name="cloud_toast_same">✓ Cloud Gemini agrees · %1$s s</string>
+    <string name="cloud_toast_new">Cloud Gemini says: %1$s · %2$s s</string>
+    <string name="cloud_toast_offline">No internet: Gemini Nano answered on the phone · %1$s s</string>
+    <string name="ask_thinking">Thinking…</string>
+    <string name="recent_desc">Open this recent identification</string>
+    <string name="receipt_title">Hybrid receipt</string>
+    <string name="receipt_empty">No identifications yet.</string>
+    <string name="receipt_ids">Identified %1$d · on the phone only %2$d (%3$d%%) · with cloud Gemini %4$d</string>
+    <string name="receipt_fallback">\u0020· cloud limit → Gemini Nano %1$d</string>
+    <string name="receipt_times">Average: %1$s</string>
+    <string name="receipt_asks">Questions %1$d · answered on the phone %2$d</string>
+    <string name="receipt_saved">Cloud calls saved: %1$d</string>
+    <string name="receipt_avg_nano">Gemini Nano %1$s s</string>
+    <string name="receipt_avg_cloud">cloud Gemini %1$s s</string>
+    <string name="chip_memory">✦ This phone’s memory · instant</string>
+    <string name="answer_unsure_hint">Not sure · %1$s</string>
+    <string name="details_next_photo">Next photo: %1$s</string>
+    <string name="route_title">Route:</string>
+    <string name="route_phone">Phone %1$s s</string>
+    <string name="route_memory">Learned memory ✓</string>
+    <string name="route_nano">Gemini Nano %1$s s</string>
+    <string name="route_nano_failed">Gemini Nano ✗</string>
+    <string name="route_cloud">Cloud Gemini %1$s s</string>
+    <string name="route_no_cloud">Cloud not needed</string>
+    <string name="menu_sample">Try a sample photo</string>
+    <string name="sample_link">No plant nearby? Try a sample photo</string>
+    <string name="sample_title">Sample photos</string>
+    <string name="sample_easy_title">Purple coneflower</string>
+    <string name="sample_easy_hint">Easy: the phone and Gemini Nano settle it, no cloud</string>
+    <string name="sample_hard_title">Snake plant in the wild</string>
+    <string name="sample_hard_hint">Hard: cloud Gemini takes a closer look (and checks pet safety)</string>
+    <string name="sample_learn1_title">Monstera, photo 1</string>
+    <string name="sample_learn1_hint">Learning: tap the right candidate to teach the phone</string>
+    <string name="sample_learn2_title">Same Monstera, photo 2</string>
+    <string name="sample_learn2_hint">After photo 1: the phone remembers and answers at once</string>
+    <string name="sample_failed">Could not open the sample.</string>
+    <string name="offline_badge">✈ Offline · runs on this phone</string>
+    <string name="menu_demo">Demo mode (for recording)</string>
+    <string name="demo_on">Demo mode on: the route is shown live and the screen stays on.</string>
+    <string name="demo_off">Demo mode off.</string>
+    <string name="demo_reset">Reset demo</string>
+    <string name="demo_reset_confirm">Forget what this phone learned, the hybrid receipt and the field guide (photos included)? Plant info for offline questions is kept.</string>
+    <string name="demo_reset_ok">Reset</string>
+    <string name="demo_reset_done">Reset. Ready for a new take.</string>
+    <string name="route_nano_running">Gemini Nano %1$d s…</string>
+    <string name="route_cloud_running">Cloud Gemini %1$d s…</string>
+    <string name="title_checking">Taking a closer look…</string>
+    <string name="title_phone_guess">Phone\'s first guess: %1$s</string>
+    <string name="route_chip_phone">Phone %1$s s</string>
+    <string name="route_chip_memory">◎ Memory ✓</string>
+    <string name="route_chip_nano">✦ Nano %1$s s</string>
+    <string name="route_chip_nano_running">✦ Nano %1$d s…</string>
+    <string name="route_chip_cloud">☁ Cloud %1$s s</string>
+    <string name="route_chip_cloud_running">☁ Cloud %1$d s…</string>
+    <string name="route_chip_no_cloud">☁ Not needed</string>
+    <string name="percent_lt1" translatable="false">&lt;1%</string>
+    <string name="receipt_tile_phone">answered on the phone</string>
+    <string name="receipt_tile_saved">cloud calls saved</string>
+    <string name="receipt_tile_nano">Gemini Nano, average</string>
+    <string name="receipt_tile_cloud">cloud Gemini, average</string>
+</resources>

@@ -1,0 +1,117 @@
+scientific,phrases,pot
+# v07 유통명 이름표. 영어 일반명·유통명·품종명(| 로 구분). 학명 문장과 섞어 이름표를 만든다(encode_text_b2.py).
+# pot=1 이면 '화분' 문장도 더한다("a photo of X, a potted houseplant.").
+Monstera deliciosa,Swiss cheese plant|split-leaf philodendron|monstera,1
+Monstera adansonii,Swiss cheese vine|monkey mask monstera,1
+Dracaena trifasciata,snake plant|mother-in-law's tongue|Sansevieria trifasciata,1
+Dracaena angolensis,cylindrical snake plant|Sansevieria cylindrica|Stuckyi,1
+Epipremnum aureum,golden pothos|devil's ivy|money plant,1
+Ficus elastica,rubber plant|rubber fig|Ficus elastica Tineke,1
+Ficus benjamina,weeping fig|variegated weeping fig|Ficus benjamina Starlight,1
+Ficus benghalensis,banyan fig Audrey|Ficus Audrey|Bengal fig,1
+Ficus altissima,council tree|Ficus altissima Yellow Gem,1
+Ficus lyrata,fiddle-leaf fig,1
+Ficus microcarpa,Chinese banyan|ginseng ficus|Ficus microcarpa Ginseng,1
+Zamioculcas zamiifolia,ZZ plant|Zanzibar gem,1
+Spathiphyllum wallisii,peace lily,1
+Heptapleurum arboricola,dwarf umbrella tree|Schefflera arboricola|variegated schefflera,1
+Dypsis lutescens,areca palm|butterfly palm,1
+Rhapis excelsa,lady palm|broadleaf lady palm,1
+Chamaedorea elegans,parlour palm|parlor palm,1
+Phoenix roebelenii,pygmy date palm,1
+Howea forsteriana,kentia palm,1
+Pachira aquatica,money tree|braided money tree,1
+Dracaena fragrans,corn plant|happy plant|Dracaena Massangeana,1
+Dracaena sanderiana,lucky bamboo,1
+Dracaena reflexa,song of India|Dracaena marginata|dragon tree,1
+Chlorophytum comosum,spider plant|variegated spider plant,1
+Hedera helix,English ivy|common ivy,1
+Nephrolepis exaltata,Boston fern|sword fern,1
+Nephrolepis cordifolia,fishbone fern|Duffii fern|lemon button fern,1
+Asplenium nidus,bird's nest fern,1
+Platycerium bifurcatum,staghorn fern,1
+Adiantum raddianum,maidenhair fern,1
+Phlebodium aureum,blue star fern,1
+Cupressus macrocarpa,Goldcrest cypress|lemon cypress|Cupressus macrocarpa Goldcrest,1
+Aglaonema commutatum,Chinese evergreen|Aglaonema,1
+Dieffenbachia seguine,dumb cane|Dieffenbachia,1
+Syngonium podophyllum,arrowhead plant|arrowhead vine,1
+Philodendron hederaceum,heartleaf philodendron|Philodendron Brasil,1
+Thaumatophyllum bipinnatifidum,lacy tree philodendron|Philodendron selloum,1
+Alocasia macrorrhizos,giant taro|elephant ear plant,1
+Hoya carnosa,wax plant|porcelain flower,1
+Radermachera sinica,China doll plant,1
+Heteropanax fragrans,happy tree,1
+Strelitzia reginae,bird of paradise flower,1
+Strelitzia nicolai,giant white bird of paradise,1
+Codiaeum variegatum,croton|garden croton,1
+Goeppertia orbifolia,Calathea orbifolia|prayer plant,1
+Goeppertia makoyana,peacock plant|Calathea makoyana,1
+Maranta leuconeura,prayer plant|red prayer plant,1
+Pilea peperomioides,Chinese money plant|pancake plant,1
+Peperomia obtusifolia,baby rubber plant|American rubber plant,1
+Anthurium andraeanum,flamingo flower|laceleaf anthurium,1
+Phalaenopsis amabilis,moth orchid|Phalaenopsis orchid,1
+Guzmania lingulata,scarlet star bromeliad,1
+Tillandsia usneoides,Spanish moss air plant,1
+Tillandsia ionantha,sky plant air plant,1
+Muehlenbeckia complexa,maidenhair vine|creeping wire vine,1
+Hydrocotyle verticillata,whorled pennywort|water coin,1
+Asparagus setaceus,asparagus fern|lace fern,1
+Streptocarpus ionanthus,African violet|Saintpaulia,1
+Cyclamen persicum,florist's cyclamen,1
+Begonia cucullata,wax begonia,1
+Begonia rex,painted-leaf begonia|rex begonia,1
+Oxalis triangularis,purple shamrock|false shamrock,1
+Zantedeschia aethiopica,calla lily|arum lily,0
+Clivia miniata,bush lily|Natal lily,1
+Euphorbia pulcherrima,poinsettia,1
+Schlumbergera truncata,Christmas cactus|holiday cactus,1
+Crassula ovata,jade plant|money plant succulent,1
+Aloe vera,aloe vera,1
+Haworthiopsis attenuata,zebra haworthia|zebra plant succulent,1
+Haworthia cymbiformis,window haworthia|cathedral window haworthia,1
+Graptopetalum paraguayense,ghost plant|mother-of-pearl plant succulent rosette,1
+Echeveria elegans,Mexican snowball|white Mexican rose succulent,1
+Echeveria secunda,glaucous echeveria rosette,1
+Echeveria agavoides,lipstick echeveria|molded wax agave,1
+Echeveria pulvinata,plush plant|chenille plant echeveria,1
+Echeveria derenbergii,painted lady echeveria,1
+Sedum morganianum,burro's tail|donkey tail,1
+Kalanchoe blossfeldiana,flaming Katy|florist kalanchoe,1
+Kalanchoe tomentosa,panda plant|pussy ears,1
+Curio rowleyanus,string of pearls,1
+Euphorbia milii,crown of thorns,1
+Kroenleinia grusonii,golden barrel cactus,1
+Opuntia microdasys,bunny ears cactus|angel's wings cactus,1
+Salvia rosmarinus,rosemary,1
+Lavandula angustifolia,English lavender|common lavender,1
+Lavandula dentata,French lavender|fringed lavender,1
+Mentha suaveolens,apple mint,1
+Mentha spicata,spearmint,1
+Ocimum basilicum,sweet basil,1
+Plectranthus amboinicus,Cuban oregano|Mexican mint,1
+Thymus vulgaris,common thyme|garden thyme,1
+Salvia officinalis,common sage|garden sage,1
+Melissa officinalis,lemon balm,1
+Pelargonium zonale,zonal geranium|garden geranium,1
+Pelargonium graveolens,rose geranium|sweet-scented geranium,1
+Citrus limon,lemon tree,1
+Murraya paniculata,orange jasmine,1
+Gardenia jasminoides,gardenia|cape jasmine,1
+Olea europaea,olive tree,1
+Ficus carica,common fig tree,0
+Vaccinium corymbosum,northern highbush blueberry,0
+Eucalyptus gunnii,cider gum|Eucalyptus gunnii,1
+Eucalyptus cinerea,silver dollar eucalyptus,1
+Hydrangea macrophylla,bigleaf hydrangea|French hydrangea,0
+Tulipa gesneriana,garden tulip,0
+Hyacinthus orientalis,common hyacinth|garden hyacinth,0
+Tagetes erecta,African marigold|Mexican marigold,0
+Gomphrena globosa,globe amaranth,0
+Impatiens walleriana,busy Lizzie|impatiens,0
+Petunia integrifolia,petunia,0
+Dianthus caryophyllus,carnation,0
+Chrysanthemum morifolium,florist's chrysanthemum|mum,0
+Bougainvillea glabra,lesser bougainvillea|paper flower,0
+Rhododendron simsii,Indian azalea|potted azalea,1

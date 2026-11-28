@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+/tools/packbuild/cache
+/tools/packbuild/work
+__pycache__/
+/tools/learncalib/work
+
+# Firebase config: use your own project (see README > Build)
+/app/google-services.json
